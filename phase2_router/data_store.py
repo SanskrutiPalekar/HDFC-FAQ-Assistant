@@ -49,7 +49,7 @@ class DataStore:
         self._maybe_refresh_nav()
         row = self._nav.get("navs", {}).get(scheme.get("amfi_code") or "")
         if row:
-            return {"value": row["nav"], "date": row["date"], "source_url": p1.AMFI_NAV_URL}
+            return {"value": row["nav"], "date": row["date"], "source_url": scheme["source_url"]}
         snap = scheme.get("nav_snapshot")
         if snap:
             return {"value": snap["value"], "date": snap["date"], "source_url": scheme["source_url"]}

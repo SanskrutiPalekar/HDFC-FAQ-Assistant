@@ -29,10 +29,10 @@ EVAL_CASES = [
     ("When was HDFC Large Cap Fund launched?", "facts", "fact", LARGE, "launched", None),
 
     # 2. Daily Real-Time NAV
-    ("What is the NAV of HDFC Large Cap Fund?", "nav", "nav", AMFI_NAV, "as of", None),
-    ("Current NAV for HDFC ELSS Tax Saver", "nav", "nav", AMFI_NAV, "₹", None),
-    ("NAV of HDFC Nifty 50 Index Fund", "nav", "nav", AMFI_NAV, "as of", None),
-    ("Net asset value of HDFC Flexi Cap", "nav", "nav", AMFI_NAV, "₹", None),
+    ("What is the NAV of HDFC Large Cap Fund?", "nav", "nav", LARGE, "as of", None),
+    ("Current NAV for HDFC ELSS Tax Saver", "nav", "nav", ELSS, "₹", None),
+    ("NAV of HDFC Nifty 50 Index Fund", "nav", "nav", NIFTY, "as of", None),
+    ("Net asset value of HDFC Flexi Cap", "nav", "nav", FLEXI, "₹", None),
 
     # 3. Concept Definitions
     ("What is ELSS?", "concept", "howto", ELSS, "Section 80C", None),
@@ -41,7 +41,7 @@ EVAL_CASES = [
     ("What is Exit Load?", "concept", "howto", AMC_GROWW, "redeems or sells units", None),
     ("What is a Riskometer?", "concept", "howto", AMC_GROWW, "SEBI", None),
     ("What is a Benchmark?", "concept", "howto", AMC_GROWW, "market index", None),
-    ("What does NAV mean?", "concept", "howto", AMFI_NAV, "per-unit market value", None),
+    ("What does NAV mean?", "concept", "howto", AMC_GROWW, "per-unit market value", None),
 
     # 4. How-To Statements
     ("How can I download my capital gains statement?", "howto", "howto", STATEMENT, "Request Statement", None),

@@ -74,7 +74,7 @@ class Engine:
                 text = answers.nav_answer(f, nav)
                 if len(attrs) > 1:
                     text += " Please ask about the other details separately."
-                return self._reply(text, nav["source_url"] if nav else f["source_url"], "nav",
+                return self._reply(text, f["source_url"], "nav",
                                    fallback=f["source_url"], scheme_id=f["scheme_id"], attributes=["nav"])
 
             page_attrs = [a for a in attrs if a != "nav"]
@@ -103,7 +103,7 @@ class Engine:
                 if "nav" in attrs:
                     return self._reply(
                         answers.all_navs_answer(self.store.facts, self.store),
-                        self.store._nav.get("source_url") or config.p1.AMFI_NAV_URL,
+                        config.p1.AMC_PAGE["url"],
                         "nav",
                         attributes=["nav"],
                     )

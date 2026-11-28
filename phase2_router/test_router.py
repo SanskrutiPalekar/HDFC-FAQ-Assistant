@@ -35,9 +35,9 @@ CASES = [
     ("expense ratio of hdfc larg cap fund", "fact", LARGE, "0.98%"),          # typo -> fuzzy match
     ("Expense ratio of HDFC Top 100?", "fact", LARGE, "0.98%"),               # old name alias
     ("Which index is the benchmark of HDFC Flexi Cap?", "fact", FLEXI, "NIFTY 500"),
-    # --- NAV (AMFI source)
-    ("What is the NAV of HDFC Large Cap Fund?", "nav", p1.AMFI_NAV_URL, "as of"),
-    ("nav hdfc elss", "nav", p1.AMFI_NAV_URL, "₹"),
+    # --- NAV (associated scheme pages)
+    ("What is the NAV of HDFC Large Cap Fund?", "nav", LARGE, "as of"),
+    ("nav hdfc elss", "nav", ELSS, "₹"),
     # --- overview
     ("Tell me about HDFC Nifty 50 Index Fund", "overview", NIFTY, "Key facts"),
     # --- how-to
