@@ -77,14 +77,14 @@ def nav_answer(f: dict, nav: dict | None) -> str:
 
 
 def all_navs_answer(facts: list, store) -> str:
-    lines = ["Latest published NAV for all covered HDFC schemes:"]
+    lines = ["Here are the latest published NAV values for all 4 HDFC schemes:\n"]
     for f in facts:
         nav = store.get_nav(f)
         val = f"₹{nav['value']}" if nav else "N/A"
         date = nav["date"] if nav else "N/A"
-        lines.append(f"• **{f['display_name']}**: {val} (as of {date})")
+        lines.append(f"• **{f['display_name']}**: {val} *(as of {date})*\n")
     lines.append("\n*(Note: Mutual fund NAVs are updated once per business day after market close).*")
-    return "\n".join(lines)
+    return "".join(lines)
 
 
 def overview_answer(f: dict) -> str:

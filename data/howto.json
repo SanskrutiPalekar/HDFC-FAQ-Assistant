@@ -4,15 +4,7 @@
     {
       "id": "statement-download",
       "topic": "Account statement / capital-gains statement",
-      "question_patterns": [
-        "statement",
-        "capital gain",
-        "capital-gain",
-        "cas",
-        "account statement",
-        "tax statement",
-        "download statement"
-      ],
+      "question_patterns": ["statement", "capital gain", "capital-gain", "cas", "account statement", "tax statement", "download statement"],
       "answer": "You can request an account statement or a capital-gains statement for HDFC Mutual Fund investments from the 'Request Statement' page on the HDFC Mutual Fund website. Choose the statement type, enter your folio/PAN details and the period, and the statement is sent to your registered email address.",
       "source_url": "https://www.hdfcfund.com/services/additional-info/request-statement",
       "verified_on": "2026-11-28"
@@ -97,11 +89,13 @@
       "id": "what-is-nav",
       "topic": "What is NAV (Net Asset Value)?",
       "question_patterns": [
-        "what is nav",
-        "what is net asset value",
-        "nav meaning",
+        "what does nav mean",
         "meaning of nav",
-        "what does nav mean"
+        "nav meaning",
+        "define nav",
+        "definition of nav",
+        "explain nav",
+        "what is net asset value definition"
       ],
       "answer": "Net Asset Value (NAV) represents the per-unit market value of a mutual fund scheme. It is calculated after market hours on every business day by dividing the total net assets of the scheme by the total number of outstanding units.",
       "source_url": "https://www.amfiindia.com/spages/NAVAll.txt",

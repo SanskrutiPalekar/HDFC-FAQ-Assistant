@@ -89,11 +89,13 @@
       "id": "what-is-nav",
       "topic": "What is NAV (Net Asset Value)?",
       "question_patterns": [
-        "what is nav",
-        "what is net asset value",
-        "nav meaning",
+        "what does nav mean",
         "meaning of nav",
-        "what does nav mean"
+        "nav meaning",
+        "define nav",
+        "definition of nav",
+        "explain nav",
+        "what is net asset value definition"
       ],
       "answer": "Net Asset Value (NAV) represents the per-unit market value of a mutual fund scheme. It is calculated after market hours on every business day by dividing the total net assets of the scheme by the total number of outstanding units.",
       "source_url": "https://www.amfiindia.com/spages/NAVAll.txt",

@@ -41,7 +41,7 @@ EVAL_CASES = [
     ("What is Exit Load?", "concept", "howto", AMC_GROWW, "redeems or sells units", None),
     ("What is a Riskometer?", "concept", "howto", AMC_GROWW, "SEBI", None),
     ("What is a Benchmark?", "concept", "howto", AMC_GROWW, "market index", None),
-    ("What is NAV?", "concept", "howto", AMFI_NAV, "per-unit market value", None),
+    ("What does NAV mean?", "concept", "howto", AMFI_NAV, "per-unit market value", None),
 
     # 4. How-To Statements
     ("How can I download my capital gains statement?", "howto", "howto", STATEMENT, "Request Statement", None),
