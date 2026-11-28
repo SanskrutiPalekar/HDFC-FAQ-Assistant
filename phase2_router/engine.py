@@ -99,6 +99,14 @@ class Engine:
 
         if not schemes:
             if attrs:
+                # If asking for NAV across all/any/our funds or today's NAV in general
+                if "nav" in attrs and re.search(r"\b(all|any|our|every|each|today|latest|current)\b", q, re.I):
+                    return self._reply(
+                        answers.all_navs_answer(self.store.facts, self.store),
+                        self.store._nav.get("source_url") or config.p1.AMFI_NAV_URL,
+                        "nav",
+                        attributes=["nav"],
+                    )
                 return self._reply(answers.clarify_scheme(self.scheme_names, attrs), config.GENERAL_URL,
                                    "clarify", attributes=attrs)
             return self._reply(answers.not_found(self.scheme_names), config.GENERAL_URL, "not_found", needs_llm=True)

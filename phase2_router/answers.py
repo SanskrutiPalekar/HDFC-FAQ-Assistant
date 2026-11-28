@@ -72,8 +72,19 @@ def facts_answer(attrs: list, f: dict) -> tuple[str, list]:
 def nav_answer(f: dict, nav: dict | None) -> str:
     if not nav:
         return f"I don't have a NAV for {f['display_name']} right now."
-    return (f"The NAV of {f['display_name']} was ₹{nav['value']} as of {nav['date']}. "
-            "NAV is published once per business day, after market close.")
+    return (f"The latest published NAV for {f['display_name']} is ₹{nav['value']} (as of {nav['date']}). "
+            "NAV is updated once per business day after market close.")
+
+
+def all_navs_answer(facts: list, store) -> str:
+    lines = ["Latest published NAV for all covered HDFC schemes:"]
+    for f in facts:
+        nav = store.get_nav(f)
+        val = f"₹{nav['value']}" if nav else "N/A"
+        date = nav["date"] if nav else "N/A"
+        lines.append(f"• **{f['display_name']}**: {val} (as of {date})")
+    lines.append("\n*(Note: Mutual fund NAVs are updated once per business day after market close).*")
+    return "\n".join(lines)
 
 
 def overview_answer(f: dict) -> str:
