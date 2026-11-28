@@ -81,25 +81,23 @@ EXAMPLE_QUESTIONS = [
 if "messages" not in st.session_state:
     st.session_state.messages = []
 
-# Scrollable chat container - keeps the header pinned at the top
-chat_container = st.container(height=480)
-
+# Quick example query buttons (original layout)
+st.markdown("##### 💡 Example Questions:")
+cols = st.columns(3)
 selected_example = None
-with chat_container:
-    # If no messages yet, show welcome guide and example questions inside the container
-    if not st.session_state.messages:
-        st.markdown("##### 💡 Click an example question to start:")
-        cols = st.columns(3)
-        for idx, col in enumerate(cols):
-            if col.button(EXAMPLE_QUESTIONS[idx], key=f"ex_{idx}", use_container_width=True):
-                selected_example = EXAMPLE_QUESTIONS[idx]
+for idx, col in enumerate(cols):
+    if col.button(EXAMPLE_QUESTIONS[idx], key=f"ex_{idx}", use_container_width=True):
+        selected_example = EXAMPLE_QUESTIONS[idx]
 
-    # Display conversation history inside the scrollable container
-    for msg in st.session_state.messages:
-        with st.chat_message(msg["role"]):
-            st.markdown(msg["content"])
-            if msg.get("source_url"):
-                st.markdown(f"🔗 **Source:** [{msg['source_url']}]({msg['source_url']})")
+# Dedicated scrollable container ONLY for questions & answers
+if st.session_state.messages:
+    qa_container = st.container(height=450)
+    with qa_container:
+        for msg in st.session_state.messages:
+            with st.chat_message(msg["role"]):
+                st.markdown(msg["content"])
+                if msg.get("source_url"):
+                    st.markdown(f"🔗 **Source:** [{msg['source_url']}]({msg['source_url']})")
 
 # Determine user input from either chat_input or a clicked example
 user_query = st.chat_input("Ask a factual question about HDFC schemes...")
@@ -108,22 +106,14 @@ if selected_example and not user_query:
 
 # Process user input
 if user_query:
-    # Append and render user message
+    # Append user query
     st.session_state.messages.append({"role": "user", "content": user_query})
-    with chat_container:
-        with st.chat_message("user"):
-            st.markdown(user_query)
 
-        # Generate answer via RAG pipeline
-        with st.chat_message("assistant"):
-            with st.spinner("Looking up official sources..."):
-                resp = pipeline.answer(user_query)
-                st.markdown(resp.text)
-                st.markdown(f"🔗 **Source:** [{resp.source_url}]({resp.source_url})")
-
-            st.session_state.messages.append({
-                "role": "assistant",
-                "content": resp.text,
-                "source_url": resp.source_url,
-            })
+    # Generate answer via RAG pipeline
+    resp = pipeline.answer(user_query)
+    st.session_state.messages.append({
+        "role": "assistant",
+        "content": resp.text,
+        "source_url": resp.source_url,
+    })
     st.rerun()
