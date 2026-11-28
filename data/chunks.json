@@ -1,0 +1,114 @@
+[
+  {
+    "id": "hdfc-flexi-cap#facts",
+    "kind": "scheme_facts",
+    "scheme_id": "hdfc-flexi-cap",
+    "text": "HDFC Flexi Cap Fund (Direct, Growth) - key facts (as of 2026-11-28).\nCategory: Equity\nSub-category: Flexi Cap\nExpense ratio: 0.74%\nExit load: Exit load of 1% if redeemed within 1 year\nMinimum SIP amount: ₹100\nMinimum lump-sum investment: ₹100\nRiskometer: Very High\nBenchmark: NIFTY 500 Total Return Index\nFund manager: Prashant Jain\nLaunch date: 01-Jan-2013\nStamp duty: 0.005% (from July 1st, 2020)\nLock-in period: None",
+    "source_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth"
+  },
+  {
+    "id": "hdfc-flexi-cap#objective",
+    "kind": "scheme_objective",
+    "scheme_id": "hdfc-flexi-cap",
+    "text": "HDFC Flexi Cap Fund (Direct, Growth) - investment objective: The scheme seeks to generate capital appreciation / income from a portfolio, predominantly invested in equity & equity related instruments.",
+    "source_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth"
+  },
+  {
+    "id": "hdfc-nifty-50-index#facts",
+    "kind": "scheme_facts",
+    "scheme_id": "hdfc-nifty-50-index",
+    "text": "HDFC Nifty 50 Index Fund (Direct, Growth) - key facts (as of 2026-11-28).\nCategory: Equity\nSub-category: Large Cap\nExpense ratio: 0.29%\nExit load: Exit load of 0.25% if redeemed within 3 days\nMinimum SIP amount: ₹100\nMinimum lump-sum investment: ₹100\nRiskometer: Very High\nBenchmark: NIFTY 50 Total Return Index\nFund manager: Krishan Daga\nLaunch date: 01-Jan-2013\nStamp duty: 0.005% (from July 1st, 2020)\nLock-in period: None",
+    "source_url": "https://groww.in/mutual-funds/hdfc-nifty-50-index-fund-direct-growth"
+  },
+  {
+    "id": "hdfc-nifty-50-index#objective",
+    "kind": "scheme_objective",
+    "scheme_id": "hdfc-nifty-50-index",
+    "text": "HDFC Nifty 50 Index Fund (Direct, Growth) - investment objective: The Scheme seeks to generate returns that are commensurate with the performance of the NIFTY 50 Index, subject to tracking errors.",
+    "source_url": "https://groww.in/mutual-funds/hdfc-nifty-50-index-fund-direct-growth"
+  },
+  {
+    "id": "hdfc-large-cap#facts",
+    "kind": "scheme_facts",
+    "scheme_id": "hdfc-large-cap",
+    "text": "HDFC Large Cap Fund (Direct, Growth) - key facts (as of 2026-11-28).\nCategory: Equity\nSub-category: Large Cap\nExpense ratio: 0.98%\nExit load: Exit load of 1% if redeemed within 1 year\nMinimum SIP amount: ₹100\nMinimum lump-sum investment: ₹100\nRiskometer: Very High\nBenchmark: NIFTY 100 Total Return Index\nFund manager: Prashant Jain\nLaunch date: 01-Jan-2013\nStamp duty: 0.005% (from July 1st, 2020)\nLock-in period: None",
+    "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth"
+  },
+  {
+    "id": "hdfc-large-cap#objective",
+    "kind": "scheme_objective",
+    "scheme_id": "hdfc-large-cap",
+    "text": "HDFC Large Cap Fund (Direct, Growth) - investment objective: The scheme seeks to provide long-term capital appreciation/income by investing predominantly in Large-Cap companies.",
+    "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth"
+  },
+  {
+    "id": "hdfc-elss-tax-saver#facts",
+    "kind": "scheme_facts",
+    "scheme_id": "hdfc-elss-tax-saver",
+    "text": "HDFC ELSS Tax Saver Fund (Direct, Growth) - key facts (as of 2026-11-28).\nCategory: Equity\nSub-category: ELSS\nExpense ratio: 1.18%\nExit load: Nil\nMinimum SIP amount: ₹500\nMinimum lump-sum investment: ₹500\nLock-in period: 3 years\nRiskometer: Very High\nBenchmark: NIFTY 500 Total Return Index\nFund manager: Vinay Kulkarni\nLaunch date: 01-Jan-2013\nStamp duty: 0.005% (from July 1st, 2020)",
+    "source_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth"
+  },
+  {
+    "id": "hdfc-elss-tax-saver#objective",
+    "kind": "scheme_objective",
+    "scheme_id": "hdfc-elss-tax-saver",
+    "text": "HDFC ELSS Tax Saver Fund (Direct, Growth) - investment objective: The scheme seeks to generate capital appreciation / income from a portfolio, comprising predominantly of equity & equity related instruments.",
+    "source_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth"
+  },
+  {
+    "id": "howto#statement-download",
+    "kind": "howto",
+    "scheme_id": null,
+    "text": "Account statement / capital-gains statement: You can request an account statement or a capital-gains statement for HDFC Mutual Fund investments from the 'Request Statement' page on the HDFC Mutual Fund website. Choose the statement type, enter your folio/PAN details and the period, and the statement is sent to your registered email address.",
+    "source_url": "https://www.hdfcfund.com/services/additional-info/request-statement"
+  },
+  {
+    "id": "howto#what-is-elss",
+    "kind": "howto",
+    "scheme_id": null,
+    "text": "What is an ELSS (Equity Linked Savings Scheme)?: An Equity Linked Savings Scheme (ELSS) is an equity-oriented mutual fund category that qualifies for tax deduction under Section 80C of the Income Tax Act up to ₹1.5 lakh per financial year. ELSS funds have a mandatory lock-in period of 3 years, which is the shortest lock-in among Section 80C investment options.",
+    "source_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth"
+  },
+  {
+    "id": "howto#what-is-expense-ratio",
+    "kind": "howto",
+    "scheme_id": null,
+    "text": "What is an Expense Ratio (TER)?: The Total Expense Ratio (TER) is the annual percentage fee charged by an asset management company to cover fund management, administration, and operating expenses. Direct plans have lower expense ratios than regular plans because they do not include distributor commissions.",
+    "source_url": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds"
+  },
+  {
+    "id": "howto#what-is-exit-load",
+    "kind": "howto",
+    "scheme_id": null,
+    "text": "What is an Exit Load?: An exit load is a fee charged by a mutual fund when an investor redeems or sells units before a specified holding period (e.g. within 1 year or 3 days). If you redeem your units after the specified exit load period, no fee is charged.",
+    "source_url": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds"
+  },
+  {
+    "id": "howto#what-is-riskometer",
+    "kind": "howto",
+    "scheme_id": null,
+    "text": "What is a Riskometer?: A riskometer is a visual gauge prescribed by SEBI that indicates the level of risk associated with a mutual fund scheme across six categories: Low, Low to Moderate, Moderate, Moderately High, High, and Very High.",
+    "source_url": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds"
+  },
+  {
+    "id": "howto#what-is-benchmark",
+    "kind": "howto",
+    "scheme_id": null,
+    "text": "What is a Benchmark?: A mutual fund benchmark is a standard financial market index (such as NIFTY 50 or NIFTY 500) against which the performance, returns, and risk of a mutual fund scheme are compared and evaluated.",
+    "source_url": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds"
+  },
+  {
+    "id": "howto#what-is-nav",
+    "kind": "howto",
+    "scheme_id": null,
+    "text": "What is NAV (Net Asset Value)?: Net Asset Value (NAV) represents the per-unit market value of a mutual fund scheme. It is calculated after market hours on every business day by dividing the total net assets of the scheme by the total number of outstanding units.",
+    "source_url": "https://www.amfiindia.com/spages/NAVAll.txt"
+  },
+  {
+    "id": "amc#overview",
+    "kind": "amc",
+    "scheme_id": null,
+    "text": "HDFC Mutual Fund (fund house) overview: HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of ₹2,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
+    "source_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth"
+  }
+]

@@ -1,0 +1,19 @@
+# API Keys and Environment
+.env
+.env.local
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local model cache
+.model_cache/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Local runtime logs & raw scrapes
+data/raw/
+data/rag_cache.json
+data/credit_usage.json
+

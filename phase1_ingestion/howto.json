@@ -1,0 +1,103 @@
+{
+  "_note": "Hand-curated factual how-to and financial concept definitions with verified public citations.",
+  "entries": [
+    {
+      "id": "statement-download",
+      "topic": "Account statement / capital-gains statement",
+      "question_patterns": ["statement", "capital gain", "capital-gain", "cas", "account statement", "tax statement", "download statement"],
+      "answer": "You can request an account statement or a capital-gains statement for HDFC Mutual Fund investments from the 'Request Statement' page on the HDFC Mutual Fund website. Choose the statement type, enter your folio/PAN details and the period, and the statement is sent to your registered email address.",
+      "source_url": "https://www.hdfcfund.com/services/additional-info/request-statement",
+      "verified_on": "2026-11-28"
+    },
+    {
+      "id": "what-is-elss",
+      "topic": "What is an ELSS (Equity Linked Savings Scheme)?",
+      "question_patterns": [
+        "what is elss",
+        "what is an elss",
+        "elss meaning",
+        "meaning of elss",
+        "what does elss mean",
+        "elss definition",
+        "definition of elss",
+        "what is equity linked savings scheme",
+        "explain elss",
+        "about elss"
+      ],
+      "answer": "An Equity Linked Savings Scheme (ELSS) is an equity-oriented mutual fund category that qualifies for tax deduction under Section 80C of the Income Tax Act up to ₹1.5 lakh per financial year. ELSS funds have a mandatory lock-in period of 3 years, which is the shortest lock-in among Section 80C investment options.",
+      "source_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
+      "verified_on": "2026-11-28"
+    },
+    {
+      "id": "what-is-expense-ratio",
+      "topic": "What is an Expense Ratio (TER)?",
+      "question_patterns": [
+        "what is expense ratio",
+        "what is the expense ratio meaning",
+        "what is ter",
+        "what is total expense ratio",
+        "expense ratio meaning",
+        "meaning of expense ratio",
+        "what does expense ratio mean"
+      ],
+      "answer": "The Total Expense Ratio (TER) is the annual percentage fee charged by an asset management company to cover fund management, administration, and operating expenses. Direct plans have lower expense ratios than regular plans because they do not include distributor commissions.",
+      "source_url": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds",
+      "verified_on": "2026-11-28"
+    },
+    {
+      "id": "what-is-exit-load",
+      "topic": "What is an Exit Load?",
+      "question_patterns": [
+        "what is exit load",
+        "exit load meaning",
+        "meaning of exit load",
+        "what does exit load mean"
+      ],
+      "answer": "An exit load is a fee charged by a mutual fund when an investor redeems or sells units before a specified holding period (e.g. within 1 year or 3 days). If you redeem your units after the specified exit load period, no fee is charged.",
+      "source_url": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds",
+      "verified_on": "2026-11-28"
+    },
+    {
+      "id": "what-is-riskometer",
+      "topic": "What is a Riskometer?",
+      "question_patterns": [
+        "what is riskometer",
+        "what is a riskometer",
+        "riskometer meaning",
+        "meaning of riskometer",
+        "what does riskometer mean"
+      ],
+      "answer": "A riskometer is a visual gauge prescribed by SEBI that indicates the level of risk associated with a mutual fund scheme across six categories: Low, Low to Moderate, Moderate, Moderately High, High, and Very High.",
+      "source_url": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds",
+      "verified_on": "2026-11-28"
+    },
+    {
+      "id": "what-is-benchmark",
+      "topic": "What is a Benchmark?",
+      "question_patterns": [
+        "what is benchmark",
+        "what is a benchmark",
+        "benchmark meaning",
+        "meaning of benchmark",
+        "what does benchmark mean"
+      ],
+      "answer": "A mutual fund benchmark is a standard financial market index (such as NIFTY 50 or NIFTY 500) against which the performance, returns, and risk of a mutual fund scheme are compared and evaluated.",
+      "source_url": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds",
+      "verified_on": "2026-11-28"
+    },
+    {
+      "id": "what-is-nav",
+      "topic": "What is NAV (Net Asset Value)?",
+      "question_patterns": [
+        "what is nav",
+        "what is net asset value",
+        "nav meaning",
+        "meaning of nav",
+        "what does nav mean"
+      ],
+      "answer": "Net Asset Value (NAV) represents the per-unit market value of a mutual fund scheme. It is calculated after market hours on every business day by dividing the total net assets of the scheme by the total number of outstanding units.",
+      "source_url": "https://www.amfiindia.com/spages/NAVAll.txt",
+      "verified_on": "2026-11-28"
+    }
+  ]
+}
