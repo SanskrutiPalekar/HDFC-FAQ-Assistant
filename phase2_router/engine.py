@@ -45,6 +45,21 @@ class Engine:
         if intents.is_advice(q):
             return self._reply(answers.REFUSAL, config.EDUCATION_URL, "refusal")
 
+        # Check for external bank accounts or personal banking services (e.g. ICICI, SBI)
+        other_bank = re.search(
+            r"\b(icici|sbi|axis(?:\s*bank)?|kotak|pnb|bob|bank of baroda|canara|yes bank|indusind|idfc)\b",
+            q,
+            re.I
+        )
+        if other_bank:
+            bank_name = other_bank.group(1).upper()
+            statement_url = "https://www.hdfcfund.com/services/additional-info/request-statement"
+            text = (
+                f"I can only answer factual questions about HDFC Mutual Fund schemes and official statements. "
+                f"I do not have access to {bank_name} or personal bank account services."
+            )
+            return self._reply(text, statement_url, "out_of_scope")
+
         schemes = resolver.find_schemes(q, self.store.facts)
         attrs = resolver.find_attributes(q)
 

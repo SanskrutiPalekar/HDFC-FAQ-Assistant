@@ -76,10 +76,19 @@ class RAGPipeline:
         match = SOURCE_EXTRACT_RE.search(raw_output)
         extracted_url = match.group(1).rstrip(".") if match else top_url
         clean_body = SOURCE_EXTRACT_RE.sub("", raw_output).strip()
+
+        # Fallback if LLM generated an empty string or trivial non-answer
+        if not clean_body or len(clean_body) < 15:
+            clean_body = (
+                "I can only answer factual questions about HDFC Mutual Fund schemes and official statements. "
+                "I do not have access to external banking services or other bank accounts."
+            )
+
         clean_text, valid_url = enforce_single_citation(clean_body, extracted_url, top_url)
 
-        # Cache the validated response
-        self.cache.set(question, clean_text, valid_url)
+        # Cache the validated response if it has content
+        if clean_text:
+            self.cache.set(question, clean_text, valid_url)
 
         return Response(
             text=clean_text,
