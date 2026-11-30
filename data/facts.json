@@ -95,7 +95,7 @@
     "option": "Growth",
     "amfi_code": "119018",
     "isin": "INF179K01YV8",
-    "expense_ratio": "0.98%",
+    "expense_ratio": "0.99%",
     "exit_load": "Exit load of 1% if redeemed within 1 year",
     "min_sip": "₹100",
     "min_lumpsum": "₹100",
@@ -113,7 +113,7 @@
       "date": "27-Nov-2026"
     },
     "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-    "as_of": "2026-11-28"
+    "as_of": "2026-11-30"
   },
   {
     "scheme_id": "hdfc-elss-tax-saver",
