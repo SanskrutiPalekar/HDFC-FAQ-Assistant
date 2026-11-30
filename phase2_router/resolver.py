@@ -8,6 +8,8 @@ from . import config
 ATTRIBUTE_SYNONYMS = {
     "expense_ratio": ["expense ratio", "total expense ratio", "ter", "expense", "expenses", "fund charges", "annual charges", "management fee", "fees", "fee"],
     "exit_load": ["exit load", "exit charge", "exit fee", "redemption charge", "redemption fee", "withdrawal charge", "exit"],
+    "max_sip": ["maximum sip amount", "max sip amount", "maximum sip", "max sip", "highest sip", "upper limit for sip", "upper limit sip", "sip upper limit", "maximum investment in sip", "max limit for sip", "maximum limit for sip"],
+    "max_lumpsum": ["maximum lumpsum amount", "maximum lump sum amount", "max lumpsum amount", "maximum lumpsum", "maximum lump sum", "max lumpsum", "max lump sum", "maximum investment", "max investment", "highest investment", "upper limit for investment"],
     "min_sip": ["minimum sip", "min sip", "sip amount", "sip minimum", "smallest sip", "sip"],
     "min_lumpsum": ["minimum lumpsum", "minimum lump sum", "lump sum", "lumpsum", "one time investment", "one-time investment", "minimum investment", "min investment"],
     "lock_in": ["lock-in", "lock in", "lockin", "locked in", "lock period", "locking period"],

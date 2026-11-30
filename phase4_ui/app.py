@@ -23,7 +23,7 @@ st.set_page_config(
 
 # Initialize pipeline once in cache (versioned cache key forces cache reload on updates)
 @st.cache_resource(show_spinner=False)
-def get_pipeline(cache_version: str = "v1.3"):
+def get_pipeline(cache_version: str = "v1.4"):
     api_key = None
     try:
         # Safe check: st.secrets raises StreamlitSecretNotFoundError if no secrets file exists

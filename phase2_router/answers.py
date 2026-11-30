@@ -2,7 +2,8 @@
 
 ATTRIBUTE_LABELS = {
     "expense_ratio": "expense ratio", "exit_load": "exit load", "min_sip": "minimum SIP",
-    "min_lumpsum": "minimum lump-sum investment", "lock_in": "lock-in period", "riskometer": "riskometer",
+    "min_lumpsum": "minimum lump-sum investment", "max_sip": "maximum SIP", "max_lumpsum": "maximum lump-sum investment",
+    "lock_in": "lock-in period", "riskometer": "riskometer",
     "benchmark": "benchmark", "nav": "NAV", "fund_manager": "fund manager", "category": "category",
     "aum": "fund size (AUM)", "launch_date": "launch date", "stamp_duty": "stamp duty", "objective": "objective",
 }
@@ -29,6 +30,12 @@ def _exit_load_sentence(name, v):
 def fact_sentence(attr: str, f: dict) -> str | None:
     """One sentence for one attribute, or None if the value is unavailable."""
     name = f["display_name"]
+    if attr == "max_sip":
+        min_v = f.get("min_sip", "₹100")
+        return f"There is no upper or maximum limit for SIP investments in {name} (investors can invest any amount, subject to banking mandate/KYC limits). The minimum SIP amount is {min_v}."
+    if attr == "max_lumpsum":
+        min_v = f.get("min_lumpsum", "₹100")
+        return f"There is no upper or maximum limit for lump-sum (one-time) investments in {name} (investors can invest any amount, subject to banking mandate/KYC limits). The minimum lump-sum investment is {min_v}."
     v = f.get(attr)
     if attr == "lock_in":
         return f"{name} has a lock-in period of {v}." if v else f"{name} has no lock-in period."
